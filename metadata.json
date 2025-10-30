@@ -1,0 +1,8 @@
+
+{
+  "name": "Halloween Image Transformer",
+  "description": "Take a picture of a person or object and transform it into a spooky Halloween character like a vampire, zombie, or witch. Download your creation and share the fun!",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
